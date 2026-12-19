@@ -1,4 +1,4 @@
-"""Meta Muse Spark adapter: identifiers, config, payloads, errors.
+"""Meta Muse Ember adapter: identifiers, config, payloads, errors.
 
 No test here touches the network: live paths run against httpx
 MockTransport. Costs follow Meta's published contributor rates
@@ -92,10 +92,10 @@ def mock_client(handler) -> httpx.Client:
 
 
 def test_exact_model_identifiers():
-    assert META_MUSE_MODEL_ID == "muse-spark-1.3-contributor"
+    assert META_MUSE_MODEL_ID == "muse-ember-1.1"
     assert META_MUSE_API_BASE == "https://api.meta.ai/v1"
     assert MetaMuseAdapter.model_id == META_MUSE_MODEL_ID
-    assert META_MUSE_PRICING_VERSION == "meta-muse-2026-11-04"
+    assert META_MUSE_PRICING_VERSION == "meta-ember-2026-12-07-unverified"
     assert META_MUSE_INPUT_USD_PER_1M == 0.10
     assert META_MUSE_OUTPUT_USD_PER_1M == 0.20
 

@@ -107,7 +107,7 @@ and does not show.
 zero model calls by design — it built the evidence pipeline the models now
 consume:
 
-- **Muse Spark 1.3 Contributor** (Meta Model API) provides visual
+- **Muse Ember 1.1** (Meta Model API) provides visual
   understanding of every listing photo: which assistance controls, sensors, and
   indicators are visible, and where.
 - **SAM 3.1** (Meta) localizes and segments the named parts — the steering-wheel
@@ -182,7 +182,7 @@ intended larger-workflow pattern; that is guidance, not a guarantee of
 acceptance.
 
 **Hackathon theme fit — Build for Your World.** Meta's models are brought
-into the used-car domain: Muse Spark Open 1026 reads assistance controls
+into the used-car domain: Muse Ember 1.1 reads assistance controls
 and indicators in listing photos, SAM 3.1 localizes the exact regions,
 and deterministic reconciliation turns both into per-claim verdicts. The
 firsthand problem is verifying advertised driver-assistance features
