@@ -12,8 +12,8 @@ reviewer — the system must never independently certify disputed features.
 
 Stack (locked): Svelte 5 + TypeScript + Vite + Tailwind mother app, Django +
 Django Ninja + SQLite + Pillow backend, WXT + Svelte + TypeScript MV3 browser
-extension. AI inference uses only Meta-developed models: Muse Spark 1.3
-Contributor and SAM 3.1 (both via Meta Model API), server-side only.
+extension. AI inference uses only Meta-developed models: Muse Ember 1.1
+and SAM 3.1 (both via Meta Model API), server-side only.
 
 ## Rule A: Engineering workflow
 
@@ -59,7 +59,7 @@ unexecuted test passed):
 
 Application inference uses only the approved Meta-developed models:
 
-- Meta `muse-spark-1.3-contributor` (base `https://api.meta.ai/v1`,
+- Meta `muse-ember-1.1` (base `https://api.meta.ai/v1`,
   credential `META_API_KEY`)
 - Meta `sam-3.1` (base `https://api.meta.ai/v1`, credential `META_API_KEY`)
 
@@ -121,7 +121,7 @@ Approved future pipeline (later PRs; PR #1 builds contracts only):
 
 1. Local deterministic image screening (validation, hash dedupe, dimensions,
    reliable placeholder/irrelevant filtering).
-2. Muse Spark Open 1026 full-image analysis.
+2. Muse Ember 1.1 full-image analysis.
 3. SAM 3.1 targeted object localization (masks/boxes; Pillow crops originals
    at high resolution — never treat segmentation alone as capability proof).
 4. Conditional Muse re-analysis of uncertain crops with original-image context.

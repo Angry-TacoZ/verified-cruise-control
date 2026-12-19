@@ -77,7 +77,7 @@ def mock_client(handler) -> httpx.Client:
 
 
 def test_exact_model_identifiers():
-    assert META_MUSE_MODEL_ID == "muse-spark-1.3-contributor"
+    assert META_MUSE_MODEL_ID == "muse-ember-1.1"
     assert META_API_BASE == "https://api.meta.ai/v1"
     assert SAM31_MODEL_ID == "sam-3.1"
     assert MetaMuseAdapter.model_id == META_MUSE_MODEL_ID

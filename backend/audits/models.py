@@ -32,7 +32,7 @@ class Stage(models.TextChoices):
 
 
 class Provider(models.TextChoices):
-    META = "meta", "Meta (Muse Spark + SAM)"
+    META = "meta", "Meta (Muse Ember + SAM)"
     LOCAL = "local", "Local (no provider call)"
 
 

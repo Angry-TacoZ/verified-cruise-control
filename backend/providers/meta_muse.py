@@ -1,14 +1,14 @@
-"""Meta Muse Spark adapter (live inference).
+"""Meta Muse Ember adapter (live inference).
 
 Calls Meta Model API's OpenAI-compatible ``POST {api_base}/chat/completions``
-with a Muse Spark model (default ``muse-spark-1.3-contributor``). Images ride
-as ``image_url`` data URIs, so local originals never need public hosting.
+with a Muse Ember model (default ``muse-ember-1.1``). Images ride as
+``image_url`` data URIs, so local originals never need public hosting.
 
-Pricing (USD per 1M tokens, verified Nov 2026 against Meta's published
-rates via promptfoo/LiteLLM/OpenRouter, all converging): input 0.10,
-output 0.20, cached input 0.002. The contributor tier permits Meta to train
-on prompts/completions; that tradeoff is the operator's explicit choice of
-model ID, recorded on every usage row.
+Pricing (USD per 1M tokens): input 0.10, output 0.20 — carried over from
+the retired Muse Spark 1.3 Contributor rates and NOT yet verified against
+Meta's published Ember rates; ``META_MUSE_PRICING_VERSION`` marks this
+carry-over so ledger rows never masquerade as verified Ember billing.
+Verify before relying on spend-cap estimates for live runs.
 
 Observation validation lives here next to the only adapter that uses it:
 the server is never the schema contract, malformed output is quarantined,
@@ -259,9 +259,9 @@ class MuseObservationResult:
     validation_warnings: tuple[str, ...] = ()
 
 
-META_MUSE_MODEL_ID = "muse-spark-1.3-contributor"
+META_MUSE_MODEL_ID = "muse-ember-1.1"
 META_MUSE_API_BASE = "https://api.meta.ai/v1"
-META_MUSE_PRICING_VERSION = "meta-muse-2026-11-04"
+META_MUSE_PRICING_VERSION = "meta-ember-2026-12-07-unverified"
 META_MUSE_INPUT_USD_PER_1M = 0.10
 META_MUSE_OUTPUT_USD_PER_1M = 0.20
 
